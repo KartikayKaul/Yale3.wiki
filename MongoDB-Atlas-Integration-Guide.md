@@ -11,7 +11,7 @@ This guide will walk you through enabling cloud saving of linkedin profile data 
 1. Go to [MongoDB Atlas](https://cloud.mongodb.com/) and create a free shared cluster.
 2. Create a database called `yale3` (this is recommended but you can use your own do not forget to update this in your `config.json` file
 3. Create a collection inside it called `profiles` (or your own choice but update the detail in `config.json`)
-4. Under _Database Access_, create a user and give them **read** and **write** access.
+4. Under _Database Access_, create a user and give them **read** and **write** access. Remember the password you have created. You need to manually put that in your connection string that you will copy to your `config.json` file.
 5. Under _Network Access_, add IP address: `0.0.0.0/0` (allows all and only auth is connection string)
 6. Find and Copy the **connection string** eg:
 ```bash
