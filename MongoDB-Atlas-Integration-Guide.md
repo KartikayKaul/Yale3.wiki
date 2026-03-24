@@ -55,5 +55,5 @@ bash deploy_vercel_function.sh`
 * It is recommended that you can restrict the MongoDB IP Access to known Vercel IPs if you want. You are allowed to do that but ensure you are using correct vercel ip range.
 
 ## 5. Good to Go
-This feature is currently under testing and not under main branch of repo which means it is not a stable feature yet.
+Successfully integrated feature.
 
