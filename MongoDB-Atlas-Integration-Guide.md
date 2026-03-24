@@ -4,7 +4,7 @@ This guide will walk you through enabling cloud saving of linkedin profile data 
 ## 1. Prerequisites
 * [MongoDB Atlas account](https://www.mongodb.com/cloud/atlas/register)
 * [Vercel account](https://vercel.com/signup) - you need to be registered to be able to use the vercel CLI in the shell script we will run
-* [Node.js (v18+)](https://nodejs.org/en)
+* [Node.js (v20+)](https://nodejs.org/en)
 * [Vercel CLI](https://vercel.com/docs/cli) - this will be likely installed through the `deploy_vercel_function.sh` bash script
 
 ## 2. Setting up MongoDB Atlas
